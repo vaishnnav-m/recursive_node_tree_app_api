@@ -12,7 +12,6 @@ const nodeSchema = new Schema<INode>({
    },
    parentId: {
       type: String,
-      required: true
    }
 }, { timestamps: true });
 
